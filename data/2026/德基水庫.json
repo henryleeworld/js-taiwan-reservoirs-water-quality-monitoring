@@ -2159,6 +2159,36 @@
                     "itemvalue": "244",
                     "itemunit": "μmho\/cm25℃",
                     "note": ""
+                },
+                {
+                    "samplelayer": "中水",
+                    "sampledepth": "9.7",
+                    "itemname": "溶氧(滴定法)",
+                    "itemengname": "",
+                    "itemengabbreviation": "DO2",
+                    "itemvalue": "-",
+                    "itemunit": "mg\/L",
+                    "note": ""
+                },
+                {
+                    "samplelayer": "中水",
+                    "sampledepth": "9.7",
+                    "itemname": "總有機碳",
+                    "itemengname": "",
+                    "itemengabbreviation": "TOC",
+                    "itemvalue": "1.33",
+                    "itemunit": "mg\/L",
+                    "note": ""
+                },
+                {
+                    "samplelayer": "中水",
+                    "sampledepth": "9.7",
+                    "itemname": "採樣深度",
+                    "itemengname": "",
+                    "itemengabbreviation": "SampleDepth",
+                    "itemvalue": "9.7",
+                    "itemunit": "m",
+                    "note": ""
                 }
             ]
         }
@@ -5002,6 +5032,16 @@
                     "itemengabbreviation": "TKN",
                     "itemvalue": "-",
                     "itemunit": "mg\/L",
+                    "note": ""
+                },
+                {
+                    "samplelayer": "表水",
+                    "sampledepth": "0.5",
+                    "itemname": "透明度",
+                    "itemengname": "",
+                    "itemengabbreviation": "SD",
+                    "itemvalue": "2.8",
+                    "itemunit": "m",
                     "note": ""
                 }
             ]
