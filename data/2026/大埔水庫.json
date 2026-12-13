@@ -687,6 +687,16 @@
                     "itemvalue": "154.4",
                     "itemunit": "%",
                     "note": ""
+                },
+                {
+                    "samplelayer": "表水",
+                    "sampledepth": "0.5",
+                    "itemname": "酸鹼值",
+                    "itemengname": "",
+                    "itemengabbreviation": "pH",
+                    "itemvalue": "9.04",
+                    "itemunit": " ",
+                    "note": ""
                 }
             ]
         }
