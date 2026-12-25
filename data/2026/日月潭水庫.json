@@ -2247,6 +2247,16 @@
                     "itemvalue": "26.2",
                     "itemunit": "℃",
                     "note": ""
+                },
+                {
+                    "samplelayer": "底水",
+                    "sampledepth": "23.5",
+                    "itemname": "懸浮固體",
+                    "itemengname": "",
+                    "itemengabbreviation": "SS",
+                    "itemvalue": "5.6",
+                    "itemunit": "mg\/L",
+                    "note": ""
                 }
             ]
         }
@@ -2998,6 +3008,16 @@
                     "itemengabbreviation": "PO4",
                     "itemvalue": "-",
                     "itemunit": "mg\/L",
+                    "note": ""
+                },
+                {
+                    "samplelayer": "表水",
+                    "sampledepth": "0.5",
+                    "itemname": "透明度",
+                    "itemengname": "",
+                    "itemengabbreviation": "SD",
+                    "itemvalue": "1.2",
+                    "itemunit": "m",
                     "note": ""
                 }
             ]
